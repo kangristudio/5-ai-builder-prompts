@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="5 AI Builder Prompts by Kangris Studio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="0.55" stop-color="#14213d"/>
+      <stop offset="1" stop-color="#0f5132"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#06d6a0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <circle cx="1120" cy="60" r="180" fill="#ffffff" opacity="0.05"/>
+  <circle cx="1180" cy="360" r="140" fill="#06d6a0" opacity="0.10"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="72" y="92" font-size="30" font-weight="700" letter-spacing="6" fill="#ffd166">KANGRIS STUDIO</text>
+    <text x="70" y="178" font-size="76" font-weight="800" fill="#ffffff">5 AI Builder Prompts</text>
+    <text x="72" y="238" font-size="31" fill="#dbe7ff">The prompts I use every day as a solo builder.</text>
+    <rect x="72" y="282" width="520" height="10" rx="5" fill="url(#accent)"/>
+    <text x="72" y="348" font-size="28" fill="#ffffff">Judge ideas · Ship checklists · Honest hooks</text>
+    <text x="72" y="388" font-size="28" fill="#ffffff">Learn from failure · Plan the day</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800" text-anchor="middle">
+    <g fill="#ffffff" opacity="0.12">
+      <rect x="900" y="110" width="92" height="92" rx="20"/>
+      <rect x="1012" y="110" width="92" height="92" rx="20"/>
+      <rect x="1124" y="110" width="92" height="92" rx="20"/>
+      <rect x="956" y="222" width="92" height="92" rx="20"/>
+      <rect x="1068" y="222" width="92" height="92" rx="20"/>
+    </g>
+    <g fill="#ffd166">
+      <text x="946" y="172">1</text>
+      <text x="1058" y="172">2</text>
+      <text x="1170" y="172">3</text>
+      <text x="1002" y="284">4</text>
+      <text x="1114" y="284">5</text>
+    </g>
+  </g>
+</svg>
